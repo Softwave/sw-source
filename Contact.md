@@ -13,7 +13,12 @@ I usually respond to messages straight away. Feel free to reach out regarding yo
 
 I am also very keen always on opportunities to collaborate. Talk to me about your projects! ![sparkles](../img/gif/sparkles.gif) 
 
-<form class="contact-form" target="_blank" action="https://formsubmit.co/97addf6415ccbb6acdaf3cef2dec06a5" method="POST">
+<form class="contact-form" action="https://formsubmit.co/b2ba53ada146c174fcda0bf94bf4761e" method="POST">
+    <!-- FormSubmit config -->
+    <input type="hidden" name="_subject" value="New message from s0ftwave.net">
+    <input type="hidden" name="_next" id="form-next" value="https://s0ftwave.net/Thanks/">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
     <div class="form-group">
       <div class="form-row">
         <div class="col">
@@ -29,3 +34,8 @@ I am also very keen always on opportunities to collaborate. Talk to me about you
     </div>
     <button type="submit" class="btn btn-lg btn-dark btn-block">Submit Form</button>
   </form>
+
+<script>
+  // Redirect to the thanks page on whatever host this is served from (localhost or live)
+  document.getElementById("form-next").value = location.origin + "/Thanks/";
+</script>
