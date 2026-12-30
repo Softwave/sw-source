@@ -1,13 +1,21 @@
 ---
 title: Shade Saver
-layout: page.html
 tags: page
 date: 2026-12-02
 image: /img/screens/ssBannerOutPage.jpg 
 description: A powerful palette organiser and colour picker tool all in one.
+permalink: /shadesaver/
+icon: /img/icons/ShadeSaver16.png
+hideDescription: true
+version: "1.0.2"
+platforms: [Windows, Linux, macOS]
+language: Java
+license: freeware
+links:
+  - label: itch.io
+    url: https://softwave.itch.io/shade-saver-ii
+    icon: Logo16.gif
 ---
-
-# Shade Saver <img src="/img/icons/ShadeSaver16.png" alt="shade-saver icon" class="inline-icon">
 
 **Last Updated: 2 December 2026**
 

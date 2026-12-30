@@ -7,6 +7,10 @@ export default function (eleventyConfig) {
     return moment(dateIn).tz('GMT').format('DD MMM YYYY');
 });
 
+    // Sort a collection A-Z by title, ignoring case
+    eleventyConfig.addFilter("byTitle", (items) =>
+        [...items].sort((a, b) => a.data.title.localeCompare(b.data.title, "en", { sensitivity: "base" })));
+
     let options = {
         html: true,
         breaks: true,

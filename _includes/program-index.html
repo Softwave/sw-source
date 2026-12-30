@@ -1,0 +1,16 @@
+{%- assign items = collections.program | byTitle -%}
+<table class="program-index">
+    <thead><tr><th data-sort="name" aria-sort="ascending">Program</th><th>Platforms</th><th data-sort="year">Language</th><!--<th>Get</th>--></tr></thead>
+<tbody>
+{%- for p in items %}
+<tr data-name="{{ p.data.title | downcase | escape }}" data-year="{{ p.data.year }}">
+<td><a href="{{ p.url }}"><b>{{ p.data.title }}</b></a>{% if p.data.status == "archived" %} (archived){% endif %}<br>{{ p.data.description }}</td>
+<td>{{ p.data.platforms | join: ", " | default: "-" }}</td>
+<!--<td>{{ p.data.year | default: "-" }}</td>-->
+<td>{{ p.data.language | default: "-" }}</td>
+<!--<td>{% for link in p.data.links %}<a href="{{ link.url }}" target="_blank">{{ link.label }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</td>-->
+</tr>
+{%- endfor %}
+</tbody>
+</table>
+<script src="/js/program-sort.js"></script>

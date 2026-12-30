@@ -1,13 +1,31 @@
 ---
 title: fib.c
-layout: page.html
 tags: page
 date: 2026-12-01
 image: /img/fibScreen1.png
 description: Blazing fast Fibonacci number finder in C, using the fast doubling method and GMP library. Calculates Fibonacci numbers with millions of digits in seconds.
+permalink: /fib/
+icon: /img/gif/purpledolphin.gif
+hideDescription: true
+status: active
+platforms: [Linux, Windows, MS-DOS]
+language: C
+requires: GMP (to build)
+license: Public Domain / CC0
+links:
+  - label: Source
+    url: https://github.com/Softwave/fib.c
+    icon: science_wm.png
+  - label: MS-DOS
+    url: https://drive.google.com/file/d/1sYN0X5hVxnfEZobiyXHsx5r253bnV6Pg/view?usp=drive_link
+    icon: msdos_16x16.png
+  - label: Linux
+    url: https://drive.google.com/file/d/18uQBKYxPJYYhvzIIds5Tq3at2DT7DxEC/view?usp=drive_link
+    icon: linux_wm.png
+  - label: Windows
+    url: https://drive.google.com/file/d/12e7mqJZPFXmRLF5uL7Wom0XfYlXvEQFy/view?usp=drive_link
+    icon: win16.png
 ---
-
-# fib.c <img src="/img/gif/purpledolphin.gif" alt="file icon" class="inline-icon">
 
 **Last Updated: 1 December 2026**
 
@@ -49,16 +67,6 @@ Params can be mixed and combined (ex: `fib -std 1000000`).
 **Cross-build for Windows from UNIX** *(requires w64-mingw32 & mingw64-gmp)*: `x86_64-w64-mingw32-gcc fib.c -o fib.exe libgmp-10.dll -O3`
 
 **Build for MS-DOS** *(requires djgpp and GMP for it)*: `gcc fibdos.c -o fibdos.exe -lgmp -O3 -std=gnu99`
-
-## Download <img src="/img/gif/pink file icon.png" alt="file icon" class="inline-icon">
-
-<a href="https://github.com/Softwave/fib.c" class="button" target="_blank"><img src="/img/gif/science_wm.png" class="button-icon">Download Source</a>
-
-<a href="https://drive.google.com/file/d/1sYN0X5hVxnfEZobiyXHsx5r253bnV6Pg/view?usp=drive_link" class="button" target="_blank"><img src="/img/gif/msdos_16x16.png" class="button-icon">MS-DOS Binary</a>
-
-<a href="https://drive.google.com/file/d/18uQBKYxPJYYhvzIIds5Tq3at2DT7DxEC/view?usp=drive_link" class="button" target="_blank"><img src="/img/gif/linux_wm.png" class="button-icon">Linux Binary</a>
-
-<a href="https://drive.google.com/file/d/12e7mqJZPFXmRLF5uL7Wom0XfYlXvEQFy/view?usp=drive_link" class="button" target="_blank"><img src="/img/gif/win16.png" class="button-icon">Windows Binary</a>
 
 ## Source Code <img src="/img/gif/planet.gif" alt="file icon" class="inline-icon">
 <pre class="collapsed">

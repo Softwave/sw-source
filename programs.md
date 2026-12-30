@@ -1,22 +1,21 @@
 ---
 title: Programs
 layout: page.html
-tags: page 
-date: 2025-03-11
+tags: page
+date: 2026-12-29
+description: An archive of computer programs, web projects, and other software by Softwave.
+eleventyImport:
+  collections: ["program"]
 ---
 
 ## Programs
 
-**Last Updated: 11 Mar 2025**
+**Last Updated: 29 Dec 2026**
 
-This page is a repository of various computer programs, web projects, or other software I've created that isn't necessarily somewhere else. Much of this is available on my [Google Drive](https://drive.google.com/drive/folders/1LcpJmHBHaP62GYaOqpmqHD4Yd-egVIFb?usp=drive_link).
+This page is a repository of various computer programs and other projects of mine that don't necessarily go anywhere else (or do!).
 
-## MISC
+{% include "program-index.html" %}
 
-* **Cranmer:** Anglican Discord bot for retrieving the 39 Articles. [[GitHub]](https://github.com/Softwave/Cranmer)
-* **fib.c:** Calculates the nth fibonacci number quickly and to an arbitrary level of precision using [GMP](https://gmplib.org/). [[LINK TO DEDICATED PAGE]](/fib)
-* **Glitcher:** A little gui-tool to glitch image files. [[LINK]](https://drive.google.com/file/d/1FVET8beyoB1fbEogrdAMoJMvQzbHc7zY/view?usp=drive_link)
-* **NBody:** CUDA particle system demo. Old.  [[LINK]](https://drive.google.com/file/d/19FvhL4qVsdOkje3qaNA1w60DPgu5OjlS/view?usp=drive_link) [[YouTube]](https://www.youtube.com/watch?v=g2o3xo3V-mQ)
-* **The Lantern:** Resources for Christians, particularly as concern Anglican theology. 
+## See Also
 
-
+* **[The Lantern](https://thelantern.neocities.org/):** Resources for Christians, particularly as concern Anglican theology.
