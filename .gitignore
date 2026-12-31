@@ -143,3 +143,5 @@ _site
 *.af~lock~
 site.af~lock~
 img/LogoPixelBig.af~lock~
+
+testfonts/

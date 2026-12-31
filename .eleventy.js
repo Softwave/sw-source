@@ -1,5 +1,6 @@
 import markdownIt from "markdown-it";
 import moment from "moment-timezone";
+import { readFileSync } from "node:fs";
 
 
 export default function (eleventyConfig) {
@@ -10,6 +11,11 @@ export default function (eleventyConfig) {
     // Sort a collection A-Z by title, ignoring case
     eleventyConfig.addFilter("byTitle", (items) =>
         [...items].sort((a, b) => a.data.title.localeCompare(b.data.title, "en", { sensitivity: "base" })));
+
+    // Puts a small PNG right into the page, so it shows at once with no separate download:
+    // <img src="{% inlinePng "img/logo.png" %}">
+    eleventyConfig.addShortcode("inlinePng", (path) =>
+        "data:image/png;base64," + readFileSync(path, "base64"));
 
     let options = {
         html: true,

@@ -58,8 +58,4 @@ h2 {
     margin-bottom: 0em;
     margin-top: 0em;
 }
-
-.button {
-    padding: 6px 10px;
-}
 </style>

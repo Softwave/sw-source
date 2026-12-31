@@ -1,9 +1,9 @@
 {%- assign items = collections.program | byTitle -%}
 <table class="program-index">
-    <thead><tr><th data-sort="name" aria-sort="ascending">Program</th><th>Platforms</th><th data-sort="year">Language</th><!--<th>Get</th>--></tr></thead>
+    <thead><tr><th data-sort="name" aria-sort="ascending">Program</th><th data-sort="platforms">Platforms</th><th data-sort="language">Language</th><!--<th>Get</th>--></tr></thead>
 <tbody>
 {%- for p in items %}
-<tr data-name="{{ p.data.title | downcase | escape }}" data-year="{{ p.data.year }}">
+<tr data-name="{{ p.data.title | downcase | escape }}" data-platforms="{{ p.data.platforms | join: ", " | downcase | escape }}" data-language="{{ p.data.language | downcase | escape }}" data-year="{{ p.data.year }}">
 <td><a href="{{ p.url }}"><b>{{ p.data.title }}</b></a>{% if p.data.status == "archived" %} (archived){% endif %}<br>{{ p.data.description }}</td>
 <td>{{ p.data.platforms | join: ", " | default: "-" }}</td>
 <!--<td>{{ p.data.year | default: "-" }}</td>-->
